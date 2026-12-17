@@ -271,7 +271,9 @@ public final class Abilities {
                 LivingEntity t = target(p, 15);
                 if (t != null) {
                     eff(t, StatusEffects.WEAKNESS, 15, 2); eff(t, StatusEffects.SLOWNESS, 15, 1); eff(t, StatusEffects.MINING_FATIGUE, 15, 2);
-                    if (t instanceof PlayerEntity pl) pl.dropSelectedItem(true);
+if (t instanceof PlayerEntity pl) {
+    pl.dropItem(pl.getMainHandStack().copyAndEmpty(), false, true);
+}
                 }
             }
             case 1 -> {

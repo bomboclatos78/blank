@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "spiritstands",
+  "version": "${version}",
+  "name": "Spirit Stands",
+  "description": "Özgün Stand tarzı ruh varlıkları: zaman durdurma, bomba, ateş, yerçekimi ve daha fazlası.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.spiritstands.SpiritMod"],
+    "client": ["com.spiritstands.SpiritModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

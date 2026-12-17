@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:nether_star"
+  },
+  {
+   "item": "minecraft:clock"
+  },
+  {
+   "item": "minecraft:echo_shard"
+  }
+ ],
+ "result": {
+  "id": "spiritstands:chrono_core",
+  "count": 1
+ }
+}

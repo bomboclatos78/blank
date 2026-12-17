@@ -1,0 +1,19 @@
+{
+ "type": "minecraft:crafting_shapeless",
+ "category": "misc",
+ "ingredients": [
+  {
+   "item": "minecraft:nether_star"
+  },
+  {
+   "item": "minecraft:ender_eye"
+  },
+  {
+   "item": "minecraft:amethyst_shard"
+  }
+ ],
+ "result": {
+  "id": "spiritstands:rift_relic",
+  "count": 1
+ }
+}

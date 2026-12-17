@@ -1,0 +1,14 @@
+{
+ "entity.spiritstands.stand": "Stand",
+ "item.spiritstands.stand_arrow": "Stand Arrow",
+ "item.spiritstands.ascension_arrow": "Ascension Arrow",
+ "item.spiritstands.chrono_core": "Chrono Core",
+ "item.spiritstands.rift_relic": "Rift Relic",
+ "item.spiritstands.serpent_seed": "Serpent Seed",
+ "item.spiritstands.zenith_shard": "Zenith Shard",
+ "key.spiritstands.summon": "Stand Çağır / Geri Çek",
+ "key.spiritstands.ability1": "Stand Yeteneği 1",
+ "key.spiritstands.ability2": "Stand Yeteneği 2",
+ "key.spiritstands.ability3": "Stand Yeteneği 3",
+ "category.spiritstands": "Spirit Stands"
+}
